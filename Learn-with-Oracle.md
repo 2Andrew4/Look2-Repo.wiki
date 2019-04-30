@@ -12,5 +12,5 @@ java 1.6 are 27<br>
 java 1.8 are 19 more optimized about generics<br>
 
 now we use it in many application loops with one simple
-order over the dot-operator (Conditional-Operator) how .setLineWrap(true);
+order over the dot-operator how .setLineWrap(true);
 in JTextArea to set a linebreak for the output.
