@@ -1,3 +1,6 @@
+Hello, while the definitions for the loops are all in the source-text I am happy
+to use this wiki - new man-pages git-stash and git-pull but here are the pool
+if any person know more about a together-play in easiest form with github please tell.
 And how behind my research for a dot in class-path stands for a Conditional-Operator
 (a sequence of non-empty elements separated by dots (U+002E FULL STOP))
 seems to be the if-case to end and begin a new part!
