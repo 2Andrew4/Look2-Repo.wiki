@@ -11,8 +11,9 @@ Please test it out with
 input in bottom line - https://github.com and connect per menu, button or key Str+e  net resource.
 All without Certificates issued in sale wise or
 any in these presentation of commented source for the program so far the next part after
-in program is to check about a www. (tld) request and so will the source about the last usage after www-check 
+in program is to check about a www (tld) request and so will the source about the last usage after www-check 
 above these check to see.
 To see inside the currently public browsers script-engine (for deeper interpretations in future code)
 is here [a little object- scanner ](https://luna-net.org/2015/child/obj.htm) (The drag and drop positions for the
-elements in the [updates](https://luna-net.org/2015/child/obj_drg.html) (the with stylesheets) are possible to save if you save the complete site after moving of elements)
+elements in the [updates](https://luna-net.org/2015/child/obj_drg.html) (the with stylesheets) are possible to save if you save the complete site after moving of elements (tested with mozilla- ok and older interpreter how opera 12 are without the auto-variable-maker 
+for the position-sets left, top, position) which are while moving inside the inspector-view how css-animations in code-viewer with moving values.
